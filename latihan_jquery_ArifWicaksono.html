@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan JQuery Arif</title>
+
+    <!-- Memanggil JQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #kotak{
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        button{
+            margin: 3px;
+        }
+
+        #panel{
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            display: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Latihan JQuery</h2>
+
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+    <button id="toggle">Toggle</button>
+    <button id="fadeout">Fade Out</button>
+    <button id="fadein">Fade In</button>
+    <button id="slideup">Slide Up</button>
+    <button id="slidedown">Slide Down</button>
+    <button id="animate">Animate</button>
+    <button id="stop">Stop</button>
+    <button id="chain">Chaining</button>
+
+    <div id="kotak"></div>
+
+    <br>
+
+    <button id="info">Tampilkan Panel</button>
+
+    <div id="panel">
+        Ini contoh panel JQuery
+    </div>
+
+    <script>
+
+        // Hide
+        $("#hide").click(function(){
+            $("#kotak").hide();
+        });
+
+        // Show
+        $("#show").click(function(){
+            $("#kotak").show();
+        });
+
+        // Toggle
+        $("#toggle").click(function(){
+            $("#kotak").toggle();
+        });
+
+        // Fade Out
+        $("#fadeout").click(function(){
+            $("#kotak").fadeOut();
+        });
+
+        // Fade In
+        $("#fadein").click(function(){
+            $("#kotak").fadeIn();
+        });
+
+        // Slide Up
+        $("#slideup").click(function(){
+            $("#kotak").slideUp();
+        });
+
+        // Slide Down
+        $("#slidedown").click(function(){
+            $("#kotak").slideDown();
+        });
+
+        // Animate
+        $("#animate").click(function(){
+            $("#kotak").animate({
+                left: '100px',
+                height: '200px',
+                width: '200px'
+            });
+        });
+
+        // Stop
+        $("#stop").click(function(){
+            $("#kotak").stop();
+        });
+
+        // Chaining
+        $("#chain").click(function(){
+            $("#kotak")
+            .css("background-color","green")
+            .slideUp(1000)
+            .slideDown(1000);
+        });
+
+        // Panel
+        $("#info").click(function(){
+            $("#panel").slideToggle();
+        });
+
+    </script>
+
+</body>
+</html>
